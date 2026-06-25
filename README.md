@@ -1,5 +1,7 @@
 # The Codex · Interview Mastery
 
+**Demo:** https://vapnguyen24.github.io/interview-mastery/
+
 Flashcard and DSA practice tool for technical interviews. Runs entirely in the browser — no server, no build step.
 
 ## Project structure
