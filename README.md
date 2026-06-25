@@ -9,9 +9,9 @@ interview/
 ├── index.html          — Main Q&A page
 ├── data-browser.js     — Q&A data
 ├── dsa.html            — DSA problems page
-├── dsa-browser.js      — DSA data (46 problems, cloned from Next.js build)
+├── dsa-browser.js      — DSA data (46 problems)
 └── additions/
-    └── blockchain.js   — 21 Blockchain questions (hand-written, not in the clone)
+    └── blockchain.js   — 21 Blockchain questions
 ```
 
 ## Q&A page (`index.html`)
